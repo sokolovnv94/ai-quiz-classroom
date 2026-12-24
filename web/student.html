@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тест · Аудитория</title><link rel="stylesheet" href="/assets/base.css">
+<script src="/assets/student.js" defer></script></head><body>
+<header><nav><strong class="brand"><i aria-hidden="true"></i>Аудитория</strong><span>Самопроверка</span></nav></header>
+<main id="student" class="stack">
+<div class="tag">Тест для группы</div>
+<h1 id="topic">Загрузка заданий…</h1><div id="state" class="muted" role="status"></div>
+<form id="test" class="stack" hidden>
+<label>Код студента<input id="alias" required minlength="2" maxlength="42" autocomplete="off" placeholder="Например, Группа-07"></label>
+<small>Используйте код, выданный преподавателем. Фамилия и почта не нужны.</small>
+<div id="items" class="stack"></div><button id="submit" class="primary">Сдать работу</button>
+</form>
+<section id="done" class="card stack" hidden><div class="tag">Работа принята</div><div id="score"></div><h2 id="percent"></h2><p>Обсудите сложные задания с преподавателем.</p></section>
+</main><div id="notice" role="alert" hidden></div></body></html>
